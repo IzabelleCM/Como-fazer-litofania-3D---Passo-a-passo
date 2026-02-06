@@ -1,0 +1,34 @@
+COMO FAZER SUA PRÓPRIA LITOFANIA:
+- Escolha uma boa imagem. Geralmente, imagens mais simples imprimem melhor do que imagens com muitos detalhes
+- Se achar necessário, use software de edição para melhorar a qualidade da imagem
+- Entre no site https://3dp.rocks/lithophane/ , clique em “Imagens” no topo e envie a sua, depois vá para “Modelo”, onde você escolhe o tipo (curvado, plano...) e clique em atualizar.
+- Por fim, vá em "Settings" e ajuste conforme achar mais adequado. Saiba que o mais importante é o “Tamanho máximo (MM)”, que altera o tamanho do modelo.
+Após qualquer alteração, você precisa clicar em ATUALIZAR nas configurações do modelo.
+- Faça o download do seu arquivo STL e coloque-o no fatiador.
+Recomendação de configuração para Model Settings:
+* Maximum Size (MM) -> 100
+* Thickness (MM) -> 3 
+* Border (MM) -> 0 
+* Thinnest Layer (MM) -> 0.6
+* Vectors Per Pixel -> 4 
+* Base/Stand Depth -> 0
+* Curve -> 0
+Recomendação de configuração para Image Settings:
+* Positive Image
+* Mirror Image Off
+* Flip Image Off
+* Refresh on Image Click
+* Repeat X Count -> 1
+* Repeat Y Count -> 1
+* Mirror Repeat Off
+* Flip Repeat Off
+
+
+INSTRUÇÕES PARA A IMPRESSÃO:
+- Use filamento branco!
+- Use preenchimento de 100%
+- A altura de camada recomendada é 0,12, porém, se você quiser a impressão mais detalhada, use uma altura menor. A altura máxima de camada é 0,2
+- Use BRIM
+- Imprima a imagem em pé
+- Não use suportes
+ 
